@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 12:53:59 +0000
+Description: MistyVPN
+Label: MistyVPN
+Origin: MistyVPN
+Suite: stable
+MD5Sum:
+ 8cedde80caa6050150148447781508ab              168 Release
+ 3ab449aa6775153a2c1516b5b485f86f              739 main/binary-amd64/Packages
+ 408d9b1e6cf3a036fe2060f2e744ce5a              541 main/binary-amd64/Packages.gz
+ 3daf65bb79ac60d1d6dd617900c96afe              739 main/binary-arm64/Packages
+ 14d1ae1c00d85ffd96178f9a38867e54              540 main/binary-arm64/Packages.gz
+SHA1:
+ cfdf6e7f8bb736a659613611cd9630dfd7f12900              168 Release
+ 34f75e16b78c15c01532764fc6429836b7bfe996              739 main/binary-amd64/Packages
+ 3da557bb2238d536b453a1b6ab85c40274eb784a              541 main/binary-amd64/Packages.gz
+ f7f3e1179f30f15b7f8ac5710a00291306a6706d              739 main/binary-arm64/Packages
+ 7334842a045ff64f968b7e3e62b835995ecc4d17              540 main/binary-arm64/Packages.gz
+SHA256:
+ 60d7e1795f109ced3367a6ae5e729045469146c19ce3508f7d934d6bef0752a7              168 Release
+ 1288982b5c2ded75d14183c63c63f2716dfcae6cf8d119645ec3b3ef92292a1e              739 main/binary-amd64/Packages
+ 6265d46e8ad4ee850f18aba8d6da3375624eaddc949949d8da24c99a8e183832              541 main/binary-amd64/Packages.gz
+ e585a55a05073f61e5f87aa5ff6ee376b1d093f0eee8ca3827112745d955cbbc              739 main/binary-arm64/Packages
+ da273823f39e113181a1904d089976d029538178a5f8d5b38b75e90061be666a              540 main/binary-arm64/Packages.gz
+SHA512:
+ 80d6cffaf2d9803f697ac2653f94460252709d9561cf19a1f4fc122b6ef38345166aa0d3e0737e2fe83b30b066248988df86bd447e78665880ac8be92cb5ac8b              168 Release
+ 98c27258a6b88815a1ff33227c477e74a0d458ef7564ecac02a7d0716bd0a5b58089bb366dd935d3f6d8d709899c67514a28e0faa0d32d22f754e537ffd71f68              739 main/binary-amd64/Packages
+ 487b304184cec0c6fe7ed1be5c8bf87803a02a1fda9252a5816086ec3e3432e1d08ec851796c702c707895752f0e3040e0c04e72018d9d7c400104e1cf8603a8              541 main/binary-amd64/Packages.gz
+ 521faca4bde96dddb4f958cce8810cc44f11489d9374bfc2c491a858605fbfacedb73e61d57533d9c6aa1cd3c4b2176f21493714abea1aeff0ecf8afebf674ac              739 main/binary-arm64/Packages
+ 9254f8908812b2eaf485d51024a15e8f0153dbd4178e2fad56201ae581ca92b92def00438f709a6692b1f54410908e9413f813f5d9184a320dd56561f570380a              540 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRCR036EdocJ+ridV3buuThv/PMcQUCax1D5wAKCRDbuuThv/PM
+cb7aAQC+SdBOQu0weR1LM3TiKvmu9wdgT53qZbfwqrYRU9SzwgEA0ZdBPG/rRvWU
+Kv9ysgVtRfj9IkJWFIVSNWe5UPdrLQY=
+=zq3Z
+-----END PGP SIGNATURE-----
