@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 19:15:04 +0000
+Description: MistyVPN
+Label: MistyVPN
+Origin: MistyVPN
+Suite: stable
+MD5Sum:
+ 93f371b71998800ee33fa527ba2cff3e              168 Release
+ af2aaab06827d09cb6743eef9e3bff84              739 main/binary-amd64/Packages
+ 28e0d26ee146fbbedf64a30c503514cb              539 main/binary-amd64/Packages.gz
+ 5f9e51b9ea811aadf6f54a072e423779              739 main/binary-arm64/Packages
+ dbef316a596b6ed0b95493876fd98784              538 main/binary-arm64/Packages.gz
+SHA1:
+ 5623400f5f03a7181bc06f51404792ce585b7f51              168 Release
+ e681f2b367eb2640d2d1f55d0e42141dc0e9e72d              739 main/binary-amd64/Packages
+ 9e0caf48055244d27b093f4d73071960c83f1d02              539 main/binary-amd64/Packages.gz
+ 510defb66871263ebfb21e75893c83cfd2398681              739 main/binary-arm64/Packages
+ 8f6de4571b5bf9e40b0c03c0722fe9fb32d53acb              538 main/binary-arm64/Packages.gz
+SHA256:
+ e85c01cf18574ace809b14db20290af2ffdd133aef972b7fda0edb8a99cc8be7              168 Release
+ 17bfd6107469f93820359695337ad841eb1004e5f1ec01044561c0fa8595c8d8              739 main/binary-amd64/Packages
+ b180f6da60f4f963dd3fd6533f286c5c79b53b87878d75740af0f1a3cb91db7a              539 main/binary-amd64/Packages.gz
+ 78054234fedf886b49bf4ced881346bf382bb70a695b51ebbf8ee82683b74182              739 main/binary-arm64/Packages
+ 2390ca859ec550228caaea6631422e30d1f9f55291e4fb474002bb13c3002a94              538 main/binary-arm64/Packages.gz
+SHA512:
+ 49b49ee34fbcafe707395104b56df7307093cf0381cf840416bad60b6d889ce777d78111ff9c41eaf9799950d99ae16ba12f0629830c3bf8e5950d712e879c0a              168 Release
+ 3c6112db17d209d946b0f4bd584c154491ea4e2cdbd2dc052188c57cb0563aa769deacae1b83aa0dc18c54c98d22f348d917dc7b23133299df220b88bcb8ca97              739 main/binary-amd64/Packages
+ e4ef7877140968fddb85b98e9c3e46d130f63697c75a187c14093307d2c6b70370aa85e8224ab8409a3e782922ed77a8e41fe0fccfb9040ea40e0932e670dec0              539 main/binary-amd64/Packages.gz
+ f13cc76cffa90c758b0a5f144295edeb4475691439dcfae7dad357666f2c6402d6aa3007c898190ddc4f9d10be2772dd8f3d03c6327b00a980a06a8e2b892282              739 main/binary-arm64/Packages
+ f6726ab9519befedeff2887db032d85d2c1659a281d511ff0263a1d125fa30c2c7fa3fecad903241694ccd19138d8937cb9af8eacab1df232b769155e8f4f866              538 main/binary-arm64/Packages.gz

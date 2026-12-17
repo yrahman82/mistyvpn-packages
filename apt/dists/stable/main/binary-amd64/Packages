@@ -1,0 +1,17 @@
+Package: mistyvpn
+Architecture: amd64
+Version: 0.1.14
+Priority: optional
+Section: net
+Maintainer: MISTY TECH LTD <support@mistyvpn.com>
+Filename: pool/main/m/mistyvpn/mistyvpn_0.1.14_amd64.deb
+Size: 13932074
+MD5sum: faf0e0ace90d24b7038ddfd9b57d18d4
+SHA1: 4e9b8cd962d24e42f7b064523073d3bf961a5805
+SHA256: ad9c139509aa5c443d49d2d8e1d3f4ca57e785284b5d4f5779a59dd5b8f10574
+SHA512: 3222848f65b2fbadb2812416b26e74b5a588ef5726cc1a03578bab3cec001df02e1af5356d8f237a3e443c661adf37a9cb3a84945cecf35e1b81798550ae5e59
+Homepage: https://mistyvpn.com
+Description: MistyVPN command-line client
+ VLESS+Reality, Hysteria2, WireGuard (with stealth) and OpenVPN, split tunnelling,
+ kill switch, ad-block, password vault and authenticator. Run "misty help".
+
